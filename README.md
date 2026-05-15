@@ -1,3 +1,0 @@
-# test-kohei
-
-Test
